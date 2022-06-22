@@ -91,6 +91,42 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 * _**EditMemberPanel**_ calls _MemberInfo’s_ _**EditMember**_ function
 * _**EventConstruct**_ calls _**SetCrew**_ and _**EditMemberPanel**_
 
+## HireableUI Functions:
+
+* _**GetMoneyText**_ is a _pure function_ that returns a text of _SirenGameMode’s Players’ Money_ 
+* _**SetStyle**_ sets the different images for the buttons
+* _**SetHireable**_ takes an input of a _character array_ and assigns that to the variable _Hireable_
+* _**GetCharacterInfoStr**_ takes an input of a _character_ and outputs a _text_ of that character’s details 
+* _**SortHireable**_ loops through the variable _Hireable_ and sorts the _characters_ into _class specific arrays_
+* _**CreateMoneyText**_ takes an int as an input and appends a $ at the start and returns it as a text
+* _**GetCharacterValue**_ takes in a _Character_ and calls _**CreateMoneyText**_ with that characters _Value_ variable and returns the text
+* _**GetCharacterByStr**_ takes an input of a _widget text item_ and calls _**GetCharacetrInfoStr**_ and compares the result and returns the _character_ that matched
+* _**GetCharacterByBtn**_ takes a _button_ as an input and compare that to the _three button variables_ and calls _**GetCharacterStr**_ with the corresponding button and then return the _character_ that matched
+* _**CheckAffordability**_ takes an input of a _character_ and compares to see if that _character’s value_ is lower than _SirenGameMode’s Players’ Money_ and returns the Boolean answer
+* _**ClickBuy**_ takes in a _button_ and disables that button and then returns that button
+* _**SetBuyButton**_ takes in a _character_ and a _button_. It calls _**CheckAffordability**_ and _**ClickBuy**_
+* _**SetInfo**_ takes in a _character_, _Options_ and _Cost Text Widgets_ and a _button_. It calls _**GetCharacterInfoStr**_,_**GetCharacterValue**_, and _**SetBuyBtn**_
+* _**DisplayInfo**_ takes in a _character array_ and displays the first 3 items by calling _**SetInfo**_ and inputting the _character[index]_, _option[index]Text Widget_, _cost[index] Text Widget_, and _button[index]_
+* _**ShowString**_ takes in a _CharacterType_ and calls _**DisplayInfo**_ with the _CharactersType_ corresponding _character array_ 
+* _**GetOrder**_ returns a _text array_ which reflects what order the _CharacterType pages_ are displaying
+* _**SetClassImg**_ takes a _CharacterType_ and sets an _image_ and _brush_ based on what _CharacterType_ _class_ was entered
+* _**SetupPage**_ calls _**SetCLassImg**_ and _**ShowString**_
+* _**SetStartupTabs**_ sets the _PageOPtions Text Widgets _
+* _**Reorder**_ takes an _int_ as an input and calls _**GetOrder**_ and changes the order of the tabs so that the input number is on top, and the rest of the previous order stays the same. This was to simulate picking out a piece of paper from a stack and placing it on top. The function then calls _**SetupPage**_
+* _**RemoveCost**_ takes a _character_ as an input and removes that _character’s value_ from _SirenGameMode Player_ and then updates _SirenGameMode’s Player_ with the result
+* _**AddToClass**_ takes a _character_ as an input and adds to _SirenGameMode’s Player_ in the _character array_ that reflects the _CharacterType_ from the input
+* _**AddToCrewStat**_s takes a _character_ as in input and adds the _characters health_ and _stamina_ to _SirenGameMode’s Player_
+* _**AddToCrew**_ takes a _character_ as an input and calls _**AddToClass**_, _**RemoveCost**_, _**AddToCrewStats**_ with the _input_
+* _**HireCharacter**_ takes a _button_ as an input and calls _**GetCharacterByBtn**_, _**AddToCrew**_, and _**ClickBuy**_
+
+The _Event Graph_ has:
+
+* _**PreConstruct**_ calls _**SetStyle**_
+* _**Construct**_ calls _**SetStartupTabs**_, _**SortHireable**_, and _**SetupPage**_
+* _**OnClicked**_ and _**OnPressed**_ for _button1_, _button2_, and _button3_ call _**HireCharacter**_ and _**SetupPage**_
+* _**OnClicked**_ for _Page2_ and _Page3_ call _**Reorder**_ 
+
+
 ***
 
 ### Content/Maps:
