@@ -152,9 +152,9 @@ The _**Event Graph**_ has:
 ### Content/StringTableCSV:
 
     Names (CSV)
-
+A CSV file with First and Last Greek names from a random name generator.
 
 ### Content/GUI/assets:
-
+I got the assets from [OpenGameArt](https://opengameart.org/) and made the grey versions of the buttons for the disabled versions and made the class images by combining assets 
    ![Img of assets used](https://github.com/SteveParker-github/SirenGame/blob/7f286858dac884ae5b41f85e163a0fbf17ee3fe2/Documents/assets.png)
 
