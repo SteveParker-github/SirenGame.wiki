@@ -67,6 +67,18 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 
 > [MemberInfoTemplate Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/MemberInfoTemplate)
 
+## CrewUI Functions:
+
+* _**GetShipHealthText**_, _**GetCrewHealthText**_, and _**GetCrewStamina**_ are _pure functions_ that returns either _ships health_, _crews total health_, or _crews total stamina_ as a text
+* Get _**CrewStaminaBarPercent**_ and _**GetCrewHealthBarPercent**_ are _pure functions_ that workout the percentage of either _health_ or _stamina_ left and returns that value.
+* _**ClearCrew**_ removes all data stored in _Characater Arrays Archers_, _Rowers_, _Soldiers_, and _CrewArray_
+* _**SetCrewArray**_ Loops through the _Character Arrays_ _Archers_,_Soldiers_, and _Rowers_ and adds the _characters_ to _Crew Array_
+* _**SetCrew**_ Calls _**ClearCrew**_ and _**SetCrewArray**_ and fills variables with data from _SirenGameMode’s Player_ variable
+* _**GetGridPos**_ takes an _index_ and works out what _row_ and _column position_ that index would be located and returns those variables
+* _**AddMemberPanel**_ calls _**GetGridPos**_ and adds a _MemberInfo Widget_ into a _uniform grid_ at the location given by _**GetGridPos**_ and returns the _MemberInfo Widget_ information
+* _**EditMemberPanel**_ calls_ MemberInfo’s_ _**EditMember**_ function
+* _**EventConstruct**_ calls _**SetCrew**_ and _**EditMemberPanel**_
+
 ***
 
 ### Content/Maps:
