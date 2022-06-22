@@ -76,7 +76,7 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 * _**SetCrew**_ Calls _**ClearCrew**_ and _**SetCrewArray**_ and fills variables with data from _SirenGameMode’s Player_ variable
 * _**GetGridPos**_ takes an _index_ and works out what _row_ and _column position_ that index would be located and returns those variables
 * _**AddMemberPanel**_ calls _**GetGridPos**_ and adds a _MemberInfo Widget_ into a _uniform grid_ at the location given by _**GetGridPos**_ and returns the _MemberInfo Widget_ information
-* _**EditMemberPanel**_ calls_ MemberInfo’s_ _**EditMember**_ function
+* _**EditMemberPanel**_ calls _MemberInfo’s_ _**EditMember**_ function
 * _**EventConstruct**_ calls _**SetCrew**_ and _**EditMemberPanel**_
 
 ***
