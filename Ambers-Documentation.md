@@ -41,7 +41,9 @@ Content/GUI/Blueprints:
     MemberInfo (Widget BP)
 
 > [CrewUI Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/CrewUI)
+
 > [HireableUI Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/HireableUI)
+
 > [MemberInfoTemplate Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/MemberInfoTemplate)
 
 ***
@@ -49,10 +51,8 @@ Content/GUI/Blueprints:
 Content/Maps:
 
     Siren_leg1 (level)
-        edited the level blueprint to show GUI
-        changed the game mode to SirenGameMode
 
-
+> [Level Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/LevelBP)
 ***
 
 Content/StringTableCSV:
