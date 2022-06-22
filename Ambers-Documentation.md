@@ -74,6 +74,19 @@ I was responsible for the implementaion of the crews UI and a shop UI.
     Siren_leg1 (level)
 
 > [Level Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/LevelBP)
+## Level Blueprint Functions:
+
+* _**SetUIGM**_ sets _SirenGameMode_ for _CrewUI_ and _HireableUI_
+* _**SetHireable**_ gets _Hireable_ from _SirenGameMode_ and assigns that to a variable _Hirable_
+* _**SetGM**_ casts the Game Mode to _SirenGameMode_
+* _**StartGame**_ calls _**SetGM**_, _**SetHirable**_, _**SetUIGM**_ and creates _CrewUI Widget_ and _Hireable Widget_
+
+The _**Event Graph**_ has:
+
+* _**BeginPlay**_, which calls _**StartGame**_. 
+* _**OnTabPressed**_ which displays _CrewUI_
+* _**OnBackspacePressed**_ which displays _HireableUI_
+
 ***
 
 ### Content/StringTableCSV:
