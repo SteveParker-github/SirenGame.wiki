@@ -67,6 +67,18 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 
 > [MemberInfoTemplate Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/MemberInfoTemplate)
 
+## MemberInfo Functions:
+
+* _**SetClassImg**_ takes in a _Character_ and returns an image based off the _characters class type_
+* _**SetClassbrush**_ take in an image and returns a _brush_ made from that image
+* _**SetClass**_ takes in a _character_ and calls _**SetClassImg**_ and _**SetClassBrush**_ 
+* _**EditMember**_ calls _**SetClass**_
+* _**Edit**_ takes in a _character_ and calls _**EditMember**_ and returns a reference to _self_
+* _**Create**_ takes in a _character_ and calls _**Edit**_ and returns _**Edits**_ _output_
+* _**GetMemberNameText**_,_**GetMemberStaminaRateText**_,_**GetStaminaText**_, and _**GetHealthText**_ are _pure functions_ that return a text version of variables from the variable _Member_
+* _**GetMemberStaminaPercent**_ and _**GetMemberHealthPercent**_ are _pure functions_ that calculate the _percentage_ of _health_ or _stamina_ left and return the value
+
+
 ## CrewUI Functions:
 
 * _**GetShipHealthText**_, _**GetCrewHealthText**_, and _**GetCrewStamina**_ are _pure functions_ that returns either _ships health_, _crews total health_, or _crews total stamina_ as a text
