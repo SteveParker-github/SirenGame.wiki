@@ -55,7 +55,7 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 
 ***
 
-Content/GUI/Blueprints:
+### Content/GUI/Blueprints:
 
     CrewUI (Widget BP)
     HireableUI (Widget BP)
@@ -69,19 +69,19 @@ Content/GUI/Blueprints:
 
 ***
 
-Content/Maps:
+### Content/Maps:
 
     Siren_leg1 (level)
 
 > [Level Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/LevelBP)
 ***
 
-Content/StringTableCSV:
+### Content/StringTableCSV:
 
     Names (CSV)
 
 
-Content/GUI/assets:
+### Content/GUI/assets:
 
    ![Img of assets used](https://github.com/SteveParker-github/SirenGame/blob/7f286858dac884ae5b41f85e163a0fbf17ee3fe2/Documents/assets.png)
 
