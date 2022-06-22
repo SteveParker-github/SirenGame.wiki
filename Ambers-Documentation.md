@@ -31,7 +31,7 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 * _**GetCharacterInfoStr**_ takes in a _character_ and create a text displaying the data based off the characters information and returns the text
 * _**SetHireableStrArray**_ take in a character array__ and loops through the characters and calls _**GetCharacterInfoStr**_ and then sorts them into text arrays based off the _characters class type_.
 * _**CreateHireable**_ calls _**SetHireable**_ and _**SetHireableStrArray**_
-* _**GameSetup**_ calls _**CreateNameArray**_, `**CreateHireable**`, and _**CreateCrew**_ and inputs _**CreateCrews**_ output into a _Ship Structure_ with base values for the _player_. 
+* _**GameSetup**_ calls _**CreateNameArray**_, _**CreateHireable**_, and _**CreateCrew**_ and inputs _**CreateCrews**_ output into a _Ship Structure_ with base values for the _player_. 
 * The _**Construction Script**_ calls _**GameSetup**_
 
 ***
