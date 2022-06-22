@@ -7,7 +7,7 @@ I was responsible for the implementaion of the crews UI and a shop UI.
 
 # Files/Folders changed:
 
-Content/:
+### Content/:
 
     SirenGameMode (GameMode BP)
 > [SirenGameMode Screenshots](https://github.com/SteveParker-github/SirenGame/tree/crew-health/Documents/SirenGameMode)
@@ -36,7 +36,7 @@ Content/:
 
 ***
 
-Content/Characters:
+### Content/Characters:
 
     Character (structure)
     CharacterName (structure)
@@ -44,7 +44,7 @@ Content/Characters:
     Names (Data Table)
 
 
-Content/Characters/Ship:
+### Content/Characters/Ship:
 
     CreateCrew (structure)
     Crew (structure)
